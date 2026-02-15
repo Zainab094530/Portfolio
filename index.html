@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Search Bar -->
+    <div class="search-container">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" data-en="Search sections..." data-ar="البحث في الأقسام..." placeholder="Search sections...">
+        </div>
+        <div class="search-results" id="searchResults"></div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Language Toggle -->
+    <button class="language-toggle" id="languageToggle" aria-label="Toggle Language">
+        <i class="fas fa-globe"></i>
+        <span class="lang-label">EN</span>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 data-en="Portfolio" data-ar="الموقع الشخصي">Portfolio</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i><span data-en="Home" data-ar="الرئيسية">Home</span></a></li>
+            <li><a href="#about" class="nav-link"><i class="fas fa-user"></i><span data-en="About Me" data-ar="عني">About Me</span></a></li>
+            <li><a href="#skills" class="nav-link"><i class="fas fa-code"></i><span data-en="Skills" data-ar="المهارات">Skills</span></a></li>
+            <li><a href="#tools" class="nav-link"><i class="fas fa-tools"></i><span data-en="Tools" data-ar="الأدوات">Tools</span></a></li>
+            <li><a href="#projects" class="nav-link"><i class="fas fa-project-diagram"></i><span data-en="Projects" data-ar="المشاريع">Projects</span></a></li>
+            <li><a href="#experience" class="nav-link"><i class="fas fa-briefcase"></i><span data-en="Experience" data-ar="الخبرة">Experience</span></a></li>
+            <li><a href="#certificates" class="nav-link"><i class="fas fa-certificate"></i><span data-en="Certificates" data-ar="الشهادات">Certificates</span></a></li>
+            <li><a href="#cv" class="nav-link"><i class="fas fa-file-alt"></i><span data-en="CV" data-ar="السيرة الذاتية">CV</span></a></li>
+            <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i><span data-en="Contact" data-ar="اتصل بنا">Contact</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Airliner Container -->
+        <div class="airliner-container">
+            <!-- Home Section -->
+            <section id="home" class="section home-section">
+                <div class="home-content">
+                    <h1 class="name" data-en="ZAINAB ALALAI" data-ar="زينب العلي">Your Name</h1>
+                    <h2 class="title" data-en="Graduated in Programming and Web Development" data-ar="خريجة من تخصص البرمجة وتطوير الويب">Professional Title</h2>
+                    <p class="introduction" data-en="Welcome to my personal website,passionate about technology and education.here you can learn more about my skills,projects,and experience." data-ar="مرحباً بك في موقعي الشخصي، شغوفة بالتكنولوجيا والتعليم.هنا يمكنك معرفة المزيد عن مهاراتي ومشاريعي وخبرتي.">
+                       
+                    </p>
+                    <a href="#contact" class="cta-button" data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</a>
+                </div>
+            </section>
+
+            <!-- About Me Section -->
+            <section id="about" class="section about-section">
+                <h2 class="section-title" data-en="About Me" data-ar="عني">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p data-en="I am a graduate with a degree in Programming and Web Development.I am passionate about technology and continuous learning.I strive to contribute to meaningful projects and collaborate with talented individuals." data-ar="أنا خريجة بتخصص البرمجة وتطويرالويب. أنا شغوفة بالتكنولوجيا والتعلم المستمر، أسعى للمساهمة في المشاريع الهادفة والتعاون مع الأفراد الموهوبين.">
+                        </p>
+                        <p data-en="My journey includes continuous self-improvement and gaining practical experience through various projects and training opportunities." data-ar="مساري يشمل تحسين الذات المستمر واكتساب الخبرة العملية من خلال المشاريع المختلفة وفرص التدريب.">
+                            My journey includes continuous self-improvement and gaining practical experience
+                            through various projects and training opportunities.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section skills-section">
+                <h2 class="section-title" data-en="Skills" data-ar="المهارات">Skills</h2>
+                <div class="skills-container">
+                    <div class="skills-category">
+                        <h3 data-en="Technical Skills" data-ar="المهارات التقنية">Technical Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <i class="fas fa-code"></i>
+                                <span data-en="Programming" data-ar="البرمجة">Programming</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-database"></i>
+                                <span data-en="Database" data-ar="قاعدة البيانات">Database</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-cloud"></i>
+                                <span data-en="Cloud Computing" data-ar="الحوسبة السحابية">Cloud Computing</span>
+                            </div>
+                           
+                            <div class="skill-item">
+                                <i class="fas fa-server"></i>
+                                <span data-en="Backend" data-ar="التطوير الخلفي">Backend</span>
+                            </div>
+                           <div class="skill-item">
+                                <i class="fas fa-server"></i>
+                                <span data-en="Frontend" data-ar="التطوير الأمامي">Frontend</span>
+                            </div>
+
+                           
+                    </div>
+                    <div class="skills-category">
+                        <h3 data-en="Soft Skills" data-ar="المهارات الشخصية">Soft Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <i class="fas fa-users"></i>
+                                <span data-en="Teamwork" data-ar="العمل الجماعي">Teamwork</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-comments"></i>
+                                <span data-en="Communication" data-ar="التواصل">Communication</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-clock"></i>
+                                <span data-en="Time Management" data-ar="إدارة الوقت">Time Management</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <span data-en="Problem Solving" data-ar="حل المشكلات">Problem Solving</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-brain"></i>
+                                <span data-en="Critical Thinking" data-ar="التفكير النقدي">Critical Thinking</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-handshake"></i>
+                                <span data-en="Adaptability" data-ar="التكيف">Adaptability</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tools Section -->
+            <section id="tools" class="section tools-section">
+                <h2 class="section-title" data-en="Tools" data-ar="الأدوات">Tools</h2>
+                <div class="tools-container">
+                    <div class="tool-item">
+                        <i class="fas fa-robot"></i>
+                        <span>Blackbox AI</span>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fas fa-code-branch"></i>
+                        <span data-en="Visual Studio" data-ar="فيجوال ستوديو">Visual Studio</span>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fas fa-server"></i>
+                        <span data-en="Wamp Server" data-ar="خادم  للربط مع قواعد البيانات">Wamp Server</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="section projects-section">
+                <h2 class="section-title" data-en="Projects" data-ar="المشاريع">Projects</h2>
+                <div class="projects-container">
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 data-en="Graduation Project" data-ar="مشروع التخرج">Graduation Project</h3>
+                        <p class="project-description" data-en="Robots that read ancient archaeological manuscripts" data-ar="روبوت قارئ للمخطوطات الأثرية القديمة">
+                            Robots that read ancient archaeological manuscripts
+                        </p>
+                        <div class="project-media horizontal-rectangle">
+                            <div class="media-item">
+                                <img src="grad-colleage/5802992715665444584_121.jpg" alt="Graduation Project Image" class="media-image">
+                            </div>
+                            <div class="media-item">
+                                <video controls class="media-video" controlsList="nodownload">
+                                    <source src="grad-colleage/ved-grad.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                        </div>
+                        <p class="copyright-notice" data-en="© Code rights for the university graduation project are reserved for the team" data-ar="© حقوق الكود لمشروع التخرج الجامعي محفوظة للفريق.">
+                            © Source code rights are reserved for the team.
+                        </p>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3 data-en="A website I designed to showcase graduation projects" data-ar="موقع صمم من قبلي لعرض مشاريع التخرج">Graduation Projects Showcase Website</h3>
+                        <p class="project-description" data-en="A website to display and showcase graduation projects from various departments" data-ar="موقع لعرض مشاريع التخرج من اقسام مختلفة">A website to display and showcase graduation projects from various departments</p>
+                        <div class="project-media">
+                            <img src="proj-hub/لقطة شاشة 2026-02-15 194626.png" alt="Project Screenshot" style="width:100%; max-width:400px; border-radius:8px; display:block; margin:15px auto;">
+                        </div>
+                        <div class="project-buttons">
+                            <button class="btn-download" onclick="downloadProject('graduation-projects-hup')">
+                                <i class="fas fa-download"></i> <span data-en="Download Project" data-ar="تحميل المشروع">Download Project</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="section experience-section">
+                <h2 class="section-title" data-en="Experience" data-ar="الخبرة">Experience</h2>
+                <div class="experience-container">
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <i class="fas fa-building"></i>
+                            <h3 data-en="Cooperative Training at Aramco" data-ar="التدريب التعاوني في أرامكو">Cooperative Training at Aramco</h3>
+                        </div>
+                        <p class="experience-duration" data-en="Duration: 22/06/2025 - 14/08/2025" data-ar="المدة:شهرين">Duration: [Start Date] - [End Date]</p>
+                        <p class="experience-description" data-en="I worked on creating an internal dashboard and developing a company website." data-ar=" لقد عملت في انشاء لوحة بيانات داخلية و تطوير موقع خاص بالشركة ">
+                            [Add your training experience details here]
+                        </p>
+                        <div class="experience-buttons">
+                            <button class="btn-view" onclick="viewFile('aramco')">
+                                <i class="fas fa-eye"></i> <span data-en="View Certificate" data-ar="عرض الشهادة">View Certificate</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certificates Section -->
+            <section id="certificates" class="section certificates-section">
+                <h2 class="section-title" data-en="Certificates" data-ar="الشهادات">Certificates</h2>
+                <div class="certificates-container">
+                
+                    <!-- IT Essentials Certificate -->
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 data-en="IT Essentials" data-ar="أساسيات تكنولوجيا المعلومات">IT Essentials</h3>
+                        <p class="certificate-title" data-en="Hardware and Software" data-ar="العتاد والبرمجيات">Hardware and Software</p>
+                        <div class="certificate-buttons">
+                            <button class="btn-view" onclick="viewCert('it-essentials')">
+                                <i class="fas fa-eye"></i> <span data-en="View" data-ar="عرض">View</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Oracle Database Certificate -->
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 data-en="Oracle Database" data-ar="قاعدة بيانات أوراكل">Oracle Database</h3>
+                        <p class="certificate-title" data-en="Database Certification" data-ar="شهادة قواعد البيانات">Database Certification</p>
+                        <div class="certificate-buttons">
+                            <button class="btn-view" onclick="viewCert('oracle')">
+                                <i class="fas fa-eye"></i> <span data-en="View" data-ar="عرض">View</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PHP Certificate -->
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 data-en="PHP Development" data-ar="تطويرPHP">PHP Development</h3>
+                        <p class="certificate-title" data-en="Marref Certificate" data-ar="شهادة مرجع">Marref Certificate</p>
+                        <div class="certificate-buttons">
+                            <button class="btn-view" onclick="viewCert('php')">
+                                <i class="fas fa-eye"></i> <span data-en="View" data-ar="عرض">View</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- HTML APP Certificate -->
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 data-en="HTML Application" data-ar="تطبيقHTML">HTML Application</h3>
+                        <p class="certificate-title" data-en="Web Development" data-ar="تطوير الويب">Web Development</p>
+                        <div class="certificate-buttons">
+                            <button class="btn-view" onclick="viewCert('html-app')">
+                                <i class="fas fa-eye"></i> <span data-en="View" data-ar="عرض">View</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Aramco Phishing Certificate -->
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 data-en="Aramco Phishing Awareness" data-ar="الوعي بالتصيد لأرامكو">Aramco Phishing Awareness</h3>
+                        <p class="certificate-title" data-en="Security Training" data-ar="تدريب أمني">Security Training</p>
+                        <div class="certificate-buttons">
+                            <button class="btn-view" onclick="viewCert('aramco-phishing')">
+                                <i class="fas fa-eye"></i> <span data-en="View" data-ar="عرض">View</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 1 -->
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 data-en="Certificate Harvard1" data-ar="شهادةهارفرد1">Certificate 1</h3>
+                        <p class="certificate-title" data-en="Training Certificate" data-ar="شهادة تدريب">Training Certificate</p>
+                        <div class="certificate-buttons">
+                            <button class="btn-view" onclick="viewCert('cert1')">
+                                <i class="fas fa-eye"></i> <span data-en="View" data-ar="عرض">View</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 data-en="Certificate Harvard 2" data-ar="شهادة هارفرد2">Certificate Harvard1</h3>
+                        <p class="certificate-title" data-en="Training Certificate" data-ar="شهادة تدريب">Training Certificate</p>
+                        <div class="certificate-buttons">
+                            <button class="btn-view" onclick="viewCert('cert2')">
+                                <i class="fas fa-eye"></i> <span data-en="View" data-ar="عرض">View</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 data-en="Certificate Harvard3" data-ar="شهادة هارفرد 3">Certificate 3</h3>
+                        <p class="certificate-title" data-en="Training Certificate" data-ar="شهادة تدريب">Training Certificate</p>
+                        <div class="certificate-buttons">
+                            <button class="btn-view" onclick="viewCert('cert3')">
+                                <i class="fas fa-eye"></i> <span data-en="View" data-ar="عرض">View</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CV Section -->
+            <section id="cv" class="section cv-section">
+                <h2 class="section-title" data-en="CV" data-ar="السيرة الذاتية">CV</h2>
+                <div class="cv-container">
+                    <p class="cv-description" data-en="View or download my Curriculum Vitae to learn more about my professional background." data-ar="عرض أو تنزيل سيرتي الذاتية لمعرفة المزيد عن خلفيتي المهنية.">
+                        View or download my Curriculum Vitae to learn more about my professional background.
+                    </p>
+                    <div class="cv-buttons">
+                        <button class="btn-view" onclick="viewCV()">
+                            <i class="fas fa-eye"></i> <span data-en="View CV" data-ar="عرض السيرة">View CV</span>
+                        </button>
+                        <button class="btn-download" onclick="downloadCV()">
+                            <i class="fas fa-download"></i> <span data-en="Download CV" data-ar="تحميل السيرة">Download CV</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section contact-section">
+                <h2 class="section-title" data-en="Contact" data-ar="اتصل بنا">Contact</h2>
+                <div class="contact-container">
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name" data-en="Name" data-ar="الاسم">Name</label>
+                                <input type="text" id="name" name="name" data-en="Your Name" data-ar="اسمك" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" data-en="Phone Number" data-ar="رقم الهاتف">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" data-en="Your Phone Number" data-ar="رقم هاتفك" placeholder="Your Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-en="Message" data-ar="الرسالة">Message</label>
+                                <textarea id="message" name="message" data-en="Your Message" data-ar="رسالتك" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-button">
+                                <i class="fas fa-paper-plane"></i> <span data-en="Submit" data-ar="إرسال">Submit</span>
+                            </button>
+                        </form>
+                    </div>
+                    <div class="contact-links">
+                        <h3 data-en="Contact Links" data-ar="روابط التواصل">Contact Links</h3>
+                        <div class="contact-links-container">
+                            <a href="https://wa.me/966505832915" class="contact-link whatsapp" title="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                            <a href="mailto:zainab33alali@gmail.com" class="contact-link email" title="Email">
+                                <i class="fas fa-envelope"></i>
+                                <span data-en="Email" data-ar="البريدالإلكتروني">Email</span>
+                            </a>
+                            <a href="https://linkedin.com/in/zainabalalii" class="contact-link linkedin" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>&copy; 2026 <span data-en="ZAINAB ALALI. All rights reserved." data-ar="زينب العلي. جميع الحقوق محفوظة.">Your Name. All rights reserved.</span></p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
